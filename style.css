@@ -1,0 +1,128 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+.bot1 {
+height: 100vh;
+background: url(biedaalt.avif);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+display: flex;
+align-items: center;
+justify-content: flex-start;
+padding-left: 100px;
+}
+.bot2 {
+color: black;
+}
+.bot2 h1{
+font-size: 50px;
+margin-bottom: 20px;
+}
+.search-box {
+display: flex;
+gap: 10px;
+margin-top: 20px;
+}
+.search-box input {
+padding: 12px 20px;
+border-radius: 25px;
+border: none;
+width: 250px;
+outline: none;
+}
+.search-box button {
+padding: 12px 20px;
+border-radius: 25px;
+border: none;
+background: black;
+color: white;
+cursor: pointer;
+}
+.food {
+padding: 60px 100px;
+background: white;
+}
+.food h2 {
+font-size: 32px;
+margin-bottom: 30px;
+}
+.food-container {
+display: flex;
+gap: 175px;
+flex-wrap: wrap;
+justify-content: flex-start;
+}
+.card {
+width: 300px;
+}
+.card img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+.card h3 {
+padding: 15px;
+}
+.add-btn {
+margin: 10px 15px 15px;
+padding: 10px;
+width: calc(100% - 30px);
+border: none;
+border-radius: 20px;
+background: black;
+color: white;
+cursor: pointer;
+transition: 0.3s;
+text-decoration: none;
+}
+.add-btn:hover {
+background: grey;
+}
+.add-btn:hover {
+background: grey;
+}
+.btn:hover {
+background: grey;
+}
+.btn:first-child {
+background: transparent;
+color: black;
+border: 1px black;
+}
+.btn-group {
+display: flex;
+gap: 10px;
+padding: 10px 15px 15px;
+}
+.top-btn {
+background-color: black;
+color: white;
+padding: 10px 20px;
+border-radius: 25px;
+text-decoration: none;
+font-size: 14px;
+display: inline-block;
+}
+.top-btn:hover {
+position: absolute;
+top: 20px;
+right: 40px;
+display: flex;
+gap: 10px;
+}
+.top-btn:link,
+.top-btn:visited {
+color: white;
+}
+.top-buttons{
+position: absolute;
+top: 20px;
+right: 30px;
+display: flex;
+gap: 15px;
+}
